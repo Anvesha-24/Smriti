@@ -1,0 +1,6 @@
+PASS: /api/health {'status': 'ok', 'voice': 'browser', 'api_key_required': False}
+PASS: main application HTTP 200 and Smriti page served, no .env or API key.
+Local process used port 3099 for isolated smoke test; Compose specifies 3000. Docker not tested.
+Python 3.13.5
+Installed packages: fastapi 0.128.2, uvicorn 0.48.0, pydantic 2.13.5, pytest 9.0.2, httpx 0.28.1
+Pinned Docker dependencies have not been verified in a container.

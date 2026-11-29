@@ -1,0 +1,16 @@
+services:
+  smriti:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      SMRITI_DB: /app/data/smriti.sqlite3
+    volumes:
+      - smriti_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+volumes:
+  smriti_data:

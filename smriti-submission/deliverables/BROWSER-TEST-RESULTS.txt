@@ -1,0 +1,1 @@
+NOT VERIFIED: Chromium launched but navigation to the local app failed with net::ERR_BLOCKED_BY_ADMINISTRATOR in the authoring environment. No browser workflow or microphone playback is claimed to have passed. Run the manual checklist on Windows. scripts/browser_smoke.py is an optional automated browser test using text recovery, not an ASR test.
